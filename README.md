@@ -1,4 +1,4 @@
-# Patrones de diseño en C++20
+# Patrones de diseño
 
 Este proyecto aplica tres patrones para desacoplar responsabilidades:
 
@@ -10,11 +10,3 @@ En resumen, el diseño desacopla:
 - el **ordenamiento** (Strategy),
 - la **creación del formato de salida** (Factory),
 - la **extensión del resultado exportado** (Decorator).
-
-Para ejecutar el ejemplo y las pruebas:
-
-```bash
-cmake -S . -B build
-cmake --build build
-ctest --test-dir build --output-on-failure
-```
